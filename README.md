@@ -69,6 +69,6 @@ I enjoy exploring different areas of computing through hands-on experiments, tec
 
 ---
 
-### 📊 GitHub Statistics
+### 🏅 TryHackMe Achievements
 
-![GitHub Stats](https://github-readme
+[![Terminaled](https://tryhackme.com/ASW.4/badges/terminaled)](https://tryhackme.com/ASW.4/badges/terminaled)
