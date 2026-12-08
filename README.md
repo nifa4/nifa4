@@ -1,16 +1,74 @@
-## Hi there 👋
+# Hi, I'm Afin Fawwaz 👋
 
-<!--
-**nifa4/nifa4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Systems Student | Exploring Hardware & Software
 
-Here are some ideas to get you started:
+I'm a Computer Systems student at **Universitas Sriwijaya**, interested in understanding how computers work, from low-level software and system security to hardware architecture and semiconductor technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy exploring different areas of computing through hands-on experiments, technical challenges, and continuous learning.
+
+---
+
+### 🧑‍💻 About Me
+
+- 🎓 Computer Systems Student at Universitas Sriwijaya.
+- 🔐 Exploring Cybersecurity, OSINT, and Digital Forensics.
+- 💻 Learning C++ and low-level programming concepts.
+- ⚙️ Interested in Computer Architecture, Microprocessors, and Embedded Systems.
+- 🔬 Exploring Semiconductor Technology and Chip Design.
+- 🧩 Practicing through CTF challenges, labs, and personal projects.
+
+---
+
+### 🔍 Areas of Interest
+
+| Field | Interests |
+|---|---|
+| Cybersecurity | CTF, OSINT, Digital Forensics |
+| Computer Hardware | CPU Architecture, Microprocessors |
+| Semiconductors | Chip Design, Semiconductor Technology |
+| Embedded Systems | ESP32, Microcontrollers, IoT |
+| Programming | C++, Low-level Programming |
+
+---
+
+### 🛠️ Tools & Technologies
+
+**Programming**
+- C++
+
+**Cybersecurity & Digital Forensics**
+- Kali Linux
+- TryHackMe
+- PicoCTF
+- ExifTool
+- Autopsy
+- Steghide, StegSolve, zsteg
+
+**OSINT**
+- Google Earth Pro
+- Google Lens
+
+**Hardware & Embedded Systems**
+- ESP32
+- Breadboard & Basic Electronics
+
+**Operating Systems**
+- Windows
+- Kali Linux
+
+---
+
+### 📚 Currently Learning
+
+- Cybersecurity Fundamentals
+- Digital Forensics & OSINT
+- C++ Programming
+- Computer Organization & Architecture
+- Digital Logic and Electronics
+- Microprocessors and Semiconductor Fundamentals
+
+---
+
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme
