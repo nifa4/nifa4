@@ -69,6 +69,6 @@ I enjoy exploring different areas of computing through hands-on experiments, tec
 
 ---
 
-### 🏅 TryHackMe Achievements
+### 🏅 TryHackMe 
 
 [![Terminaled](https://tryhackme-badges.s3.amazonaws.com/ASW.4.png)](https://tryhackme.com/ASW.4/badges/terminaled)
